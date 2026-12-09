@@ -1,0 +1,5 @@
+{
+  "DQN (λ=0)": "B_main_dqn",
+  "Double DQN (λ=0)": "B_main_ddqn",
+  "Fair DDQN (λ=2)": "B_main_fair"
+}

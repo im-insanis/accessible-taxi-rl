@@ -1,0 +1,23 @@
+# Raw trip records and row-level derivatives are NOT published (research ethics).
+# Re-create them with scripts/download_data.py and scripts/preprocess.py.
+data/raw/
+data/external/
+data/processed/*.pkl
+
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+
+# console logs of training runs (CSV learning curves are kept)
+logs/*.out
+logs/*.err
+
+# exploratory runs that are not part of the reported experiments
+models/pilot_*
+models/diag_*
+models/B_p*_s*.pt
+models/B_sw_*
+
+# Office lock files
+~$*
