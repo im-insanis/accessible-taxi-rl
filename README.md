@@ -48,15 +48,17 @@
 **정직한 요약**: RL은 Nearest보다 꼬리를 줄였지만, 평균 효율과 형평성 목적 모두에서 **검증기간에 튜닝한 단순 고정 규칙을 넘지 못했습니다.** 이 프로젝트의 가장 실용적인 발견은 "대기시간에 작은 가중치(β≈0.1~0.2)를 더하는 것만으로 평균 손실 없이 장시간 대기를 크게 줄일 수 있다"는 점입니다. 이 결과는 시뮬레이션 결과이며, 실제 운영 효과와 구분해야 합니다.
 
 ### 학습된 모델 다운로드
-모든 체크포인트는 [`models/`](models/)에 있으며 GitHub에서 파일을 열고 "Download raw file"로 받을 수 있습니다(각 25~83KB).
+아래 링크를 누르면 체크포인트 파일(.pt, 각 25~83KB)이 바로 다운로드됩니다. 전체 목록은 [`models/`](https://github.com/im-insanis/accessible-taxi-rl/tree/main/models) 폴더에 있습니다.
 
-| 모델 | 파일 | seed |
-|---|---|---|
-| DQN (λ=0) | [`models/B_main_dqn_s{0..4}.pt`](models/) | 5 |
-| Double DQN (λ=0) | [`models/B_main_ddqn_s{0..4}.pt`](models/) | 5 |
-| 형평성 DDQN (λ=2, τ=60) | [`models/B_main_fair_s{0..4}.pt`](models/) | 5 |
-| 정식화 A Direct DDQN | [`models/A_direct_s{0..4}.pt`](models/) | 5 |
-| 하이퍼파라미터 변형 (λ, τ, lr, window, n-step, Dueling) | `models/B_hp_*_s{0..2}.pt` | 3 |
+| 모델 | 다운로드 (학습 seed별) |
+|---|---|
+| DQN (λ=0) | [s0](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_dqn_s0.pt) · [s1](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_dqn_s1.pt) · [s2](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_dqn_s2.pt) · [s3](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_dqn_s3.pt) · [s4](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_dqn_s4.pt) |
+| Double DQN (λ=0) | [s0](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_ddqn_s0.pt) · [s1](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_ddqn_s1.pt) · [s2](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_ddqn_s2.pt) · [s3](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_ddqn_s3.pt) · [s4](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_ddqn_s4.pt) |
+| 형평성 DDQN (λ=2, τ=60) | [s0](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_fair_s0.pt) · [s1](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_fair_s1.pt) · [s2](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_fair_s2.pt) · [s3](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_fair_s3.pt) · [s4](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/B_main_fair_s4.pt) |
+| 정식화 A Direct DDQN | [s0](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/A_direct_s0.pt) · [s1](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/A_direct_s1.pt) · [s2](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/A_direct_s2.pt) · [s3](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/A_direct_s3.pt) · [s4](https://github.com/im-insanis/accessible-taxi-rl/raw/main/models/A_direct_s4.pt) |
+| 하이퍼파라미터 변형 (λ, τ, lr, window, n-step, Dueling; 3 seeds) | [`models/`](https://github.com/im-insanis/accessible-taxi-rl/tree/main/models) 폴더의 `B_hp_*_s{0..2}.pt` |
+
+불러오는 방법은 [7. 실행 방법](#7-실행-방법)에 있습니다.
 
 ---
 
